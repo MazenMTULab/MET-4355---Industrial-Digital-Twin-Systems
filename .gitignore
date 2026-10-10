@@ -1,0 +1,48 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# IDE and generated project files
+.plastic/
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+sysinfo.txt
+crashlytics-build.properties
+
+# Build artifacts and packaged exports
+*.apk
+*.aab
+*.app
+*.unitypackage
+ExportedObj/
+
+# Unity and OS metadata
+**/Assets/AssetStoreTools/
+**/Assets/Plugins/PlasticSCM*
+**/Assets/AddressableAssetsData/*/*.bin*
+**/Assets/StreamingAssets/aa/
+~UnityDirMonSyncFile~*
+.DS_Store
+Thumbs.db
+Desktop.ini
